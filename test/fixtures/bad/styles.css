@@ -1,0 +1,15 @@
+.a { color: #fff; }
+.b { color: white; }
+.c { background: rgb(0 0 0 / 50%); }
+.d { color: oklch(70% 0.1 50); }
+.e { font-family: Inter, sans-serif; }
+.f { font: 13px/1.5 "Helvetica Neue", sans-serif; }
+.g { border-radius: 6px; }
+.h { border-top-left-radius: 0.5rem; }
+.i { text-shadow: 0 0 4px var(--accent); }
+.j { filter: drop-shadow(0 0 4px var(--accent)); }
+.k { background: linear-gradient(var(--bg), var(--surface)); }
+.l { transition: opacity 500ms ease; }
+.m { transition-duration: 1s; }
+.n { @apply bg-[#fff]; }
+.o { color: #fff; /* guidelines-ignore */ }

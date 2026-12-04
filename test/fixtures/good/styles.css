@@ -1,0 +1,33 @@
+/* Token-based styles that follow the guidelines. */
+.card {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  font-family: var(--font-ui);
+  font: 500 13px/1.4 var(--font-ui);
+  box-shadow: var(--shadow);
+  transition: background-color 150ms ease, color 0.3s ease;
+  outline-color: transparent;
+  fill: currentColor;
+  background-color: color-mix(in srgb, var(--accent) 40%, var(--surface));
+}
+
+.pill {
+  border-radius: 9999px;
+  border-top-left-radius: 0;
+  border-bottom-right-radius: 50%;
+  border-radius: calc(var(--r-md) - 2px);
+  font-family: inherit;
+  filter: grayscale(1);
+}
+
+.ignored {
+  color: #fff; /* guidelines-ignore: matches the OS-drawn titlebar */
+  /* guidelines-ignore: Monaco needs a literal family */
+  font-family: Menlo, monospace;
+}
+
+.applied {
+  @apply bg-surface text-muted-foreground rounded-md duration-150;
+}

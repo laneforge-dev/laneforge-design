@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>Laneforge</title>
+<rect width="64" height="64" rx="12" fill="#1C1917"/>
+<polygon points="8.00,13.62 56.00,13.62 56.00,19.74 19.23,19.74" fill="#F5F0E6"/>
+<rect x="24.34" y="23.83" width="25.53" height="6.13" fill="#E5484D"/>
+<rect x="29.45" y="34.04" width="15.32" height="6.13" fill="#F5F0E6"/>
+<rect x="18.21" y="44.26" width="37.79" height="6.13" fill="#F5F0E6"/>
+</svg>
